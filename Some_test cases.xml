@@ -1,0 +1,22 @@
+<suite name="All Test Suite">
+    <test verbose="2" preserve-order="true" name="D:/Selenium_Project_FW/src/test/java/com/demo_webshop_Testcases/Login_Test.java">
+        <parameter name = 'browser' value="chrome"></parameter>
+        <classes>
+            <class name="com.demo_webshop_Testcases.Login_Test">
+                <methods>
+                    <include name="Login_Test_001"/>
+                </methods>
+            </class>
+        </classes>
+    </test>
+<!--    <test verbose="2" preserve-order="true" name="D:/Selenium_Project_FW/src/test/java/com/demo_webshop_Testcases/Reg_Page_testcase.java">-->
+<!--        <parameter name = 'browser' value="Edge"></parameter>-->
+<!--        <classes>-->
+<!--            <class name="com.demo_webshop_Testcases.Reg_Page_testcase">-->
+<!--                <methods>-->
+<!--                    <include name="register_test_001"/>-->
+<!--                </methods>-->
+<!--            </class>-->
+<!--        </classes>-->
+<!--    </test>-->
+</suite>
